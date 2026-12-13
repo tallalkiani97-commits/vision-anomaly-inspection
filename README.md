@@ -14,7 +14,27 @@ Manufacturing and quality teams need more than a binary prediction. They need to
 
 **Result:** The CLI outputs an anomaly ratio, region count, and annotated image. The synthetic fixture makes the pipeline runnable without a private manufacturing dataset.
 
-## Run it
+## Run it locally
+
+Run these commands in a terminal after cloning the repository. You need Python 3.10+, Git, and `pip`.
+
+```bash
+git clone https://github.com/tallalkiani97-commits/vision-anomaly-inspection.git
+cd vision-anomaly-inspection
+```
+
+### Windows PowerShell
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -e ".[dev]"
+python scripts/make_fixture.py
+python scripts/inspect_pair.py data/reference.png data/candidate_with_defect.png
+pytest -q
+```
+
+### macOS/Linux
 
 ```bash
 python3 -m venv .venv
