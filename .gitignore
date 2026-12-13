@@ -9,3 +9,5 @@ outputs/
 !data/*.png
 !data/README.md
 !data/manifest.json
+
+*.egg-info/
