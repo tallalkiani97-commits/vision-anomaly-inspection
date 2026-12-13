@@ -21,9 +21,13 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
 python scripts/make_fixture.py
-python scripts/inspect_pair.py outputs/reference.png outputs/candidate_with_defect.png
+python scripts/inspect_pair.py data/reference.png data/candidate_with_defect.png
 pytest -q
 ```
+
+## Included dataset
+
+A small synthetic fixture is committed under [`data/`](data/). See [`data/README.md`](data/README.md) and [`data/manifest.json`](data/manifest.json) for provenance and reproduction instructions. It is included for reproducible smoke tests, not for accuracy claims.
 
 ## Architecture
 

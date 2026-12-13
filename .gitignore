@@ -4,3 +4,8 @@ outputs/
 *.pyc
 *.png
 *.jpg
+
+# Keep the small, reproducible fixture dataset in Git.
+!data/*.png
+!data/README.md
+!data/manifest.json
