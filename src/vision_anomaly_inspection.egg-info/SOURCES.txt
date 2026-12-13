@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/vision_anomaly_inspection.egg-info/PKG-INFO
+src/vision_anomaly_inspection.egg-info/SOURCES.txt
+src/vision_anomaly_inspection.egg-info/dependency_links.txt
+src/vision_anomaly_inspection.egg-info/requires.txt
+src/vision_anomaly_inspection.egg-info/top_level.txt
+src/vision_inspection/__init__.py
+src/vision_inspection/compare.py
+tests/test_compare.py
